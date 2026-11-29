@@ -1,0 +1,54 @@
+LocalAddress,LocalPort,OwningProcess,ProcessName
+::,58090,12984,OVRServer_x64
+::,58089,12984,OVRServer_x64
+::,58086,12984,OVRServer_x64
+::,58064,12984,OVRServer_x64
+::,58063,12984,OVRServer_x64
+::,56018,4612,Stream Controller
+::,49672,1308,services
+::1,49669,4428,jhi_service
+::,49668,3964,spoolsv
+::,49667,3108,svchost
+::,49666,2868,svchost
+::,49665,1216,wininit
+::,49664,1336,lsass
+::1,42050,28680,OneDrive.Sync.Service
+::,26433,22132,node20
+::,24508,4612,Stream Controller
+::,18618,4612,Stream Controller
+::,7680,25740,svchost
+::,445,4,System
+::,135,1720,svchost
+127.0.0.1,60801,24740,Superhuman.WebUI
+0.0.0.0,60637,19220,SpotifyLauncher
+127.0.0.1,58329,2296,steam
+127.0.0.1,58326,2296,steam
+127.0.0.1,51119,25224,python
+127.0.0.1,51118,36116,python
+127.0.0.1,51066,15044,pythonw
+127.0.0.1,51065,15044,pythonw
+127.0.0.1,51050,25224,python
+127.0.0.1,51049,25224,python
+127.0.0.1,51048,25224,python
+127.0.0.1,51047,25224,python
+127.0.0.1,51046,25224,python
+127.0.0.1,51029,36116,python
+127.0.0.1,51028,36116,python
+127.0.0.1,51027,36116,python
+127.0.0.1,51026,36116,python
+127.0.0.1,51025,36116,python
+0.0.0.0,49672,1308,services
+0.0.0.0,49668,3964,spoolsv
+0.0.0.0,49667,3108,svchost
+0.0.0.0,49666,2868,svchost
+0.0.0.0,49665,1216,wininit
+0.0.0.0,49664,1336,lsass
+0.0.0.0,27036,2296,steam
+127.0.0.1,23519,4612,Stream Controller
+127.0.0.1,21128,15044,pythonw
+127.0.0.1,9180,4492,lghub_updater
+127.0.0.1,6463,13752,Discord
+0.0.0.0,5040,9284,svchost
+127.0.0.1,2087,35112,pythonw
+192.168.1.11,139,4,System
+0.0.0.0,135,1720,svchost
