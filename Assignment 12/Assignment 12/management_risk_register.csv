@@ -1,0 +1,11 @@
+Risk_ID,Risk_Description,Inherent_Likelihood,Inherent_Impact,Residual_Likelihood,Residual_Impact,Treatment_Strategy,Due_Date,Treatment_Status,Owner,Inherent_Risk,Residual_Risk,Inherent_Risk_Level,Risk_Level,Review_Flag,Overdue
+R-001,Unpatched public web server,5,5,3,4,Mitigate,2026-11-12,Open,Infrastructure,25,12,Critical,High,False,True
+R-004,Phishing credential theft,4,4,3,3,Mitigate,2026-12-10,In Progress,Security,16,9,High,Medium,False,False
+R-010,Database access misconfiguration,5,4,3,3,Mitigate,2026-11-09,In Progress,DBA,20,9,Critical,Medium,False,True
+R-002,Shared administrator account,4,5,2,4,Mitigate,2026-12-05,In Progress,IAM,20,8,Critical,Medium,False,False
+R-005,Vendor service outage,3,5,2,4,Transfer,2026-12-01,Open,Vendor Mgmt,15,8,High,Medium,False,False
+R-006,Excessive account privileges,4,4,2,3,Mitigate,2026-11-15,Open,IAM,16,6,High,Medium,False,True
+R-007,Unreviewed application logs,3,4,2,3,Mitigate,2026-12-15,Closed,SOC,12,6,High,Medium,False,False
+R-003,Unencrypted laptop backup,3,4,2,2,Mitigate,2026-11-01,Open,IT Ops,12,4,High,Low,False,True
+R-009,Lost mobile device,3,3,2,2,Accept,2026-12-30,Open,IT Ops,9,4,Medium,Low,False,False
+R-008,Expired TLS certificate,3,3,1,3,Mitigate,2026-11-20,Open,Infrastructure,9,3,Medium,Low,False,True

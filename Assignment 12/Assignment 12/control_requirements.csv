@@ -1,0 +1,11 @@
+Control_ID,Requirement,Severity,Owner
+AC-2,Account Management,Critical,IAM
+AC-7,Unsuccessful Logon Attempts,High,IAM
+AU-2,Event Logging,High,SOC
+CM-6,Configuration Settings,High,IT Ops
+IA-5,Authenticator Management,Critical,IAM
+IR-4,Incident Handling,High,SOC
+RA-5,Vulnerability Monitoring,High,Security
+SC-8,Transmission Confidentiality and Integrity,Medium,Network
+SI-2,Flaw Remediation,High,IT Ops
+CP-9,System Backup,Medium,IT Ops

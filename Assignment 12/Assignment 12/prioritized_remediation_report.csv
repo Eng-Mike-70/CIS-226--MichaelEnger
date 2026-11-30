@@ -1,0 +1,6 @@
+Control_ID,Requirement,Severity,Owner,Assessment_Status,Evidence_Reference,Assessment_Date
+AC-2,Account Management,Critical,IAM,Failed,HR termination record and enabled account,2026-11-10
+IA-5,Authenticator Management,Critical,IAM,Untested,,
+CM-6,Configuration Settings,High,IT Ops,Failed,Baseline drift report,2026-11-12
+SI-2,Flaw Remediation,High,IT Ops,Failed,Patch backlog report,2026-11-15
+AU-2,Event Logging,High,SOC,Untested,,
