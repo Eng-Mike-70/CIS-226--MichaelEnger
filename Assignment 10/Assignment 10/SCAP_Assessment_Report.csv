@@ -1,0 +1,9 @@
+Category,Security Check,Status,Details
+Firewall,Windows Firewall,PASS,All three Windows Firewall profiles are enabled. Domain: FAIL; Private: FAIL; Public: FAIL
+Antivirus,Microsoft Defender,PASS,Antivirus and real-time protection enabled.
+Account Security,User Account Control,PASS,User Account Control is enabled.
+Account Security,Guest Account,PASS,Guest account is disabled.
+Network Security,SMBv1 Configuration,PASS,SMBv1 is disabled.
+Boot Security,Secure Boot,PASS,Secure Boot is enabled.
+Windows Updates,Installed Updates,INFO,Collected 7 installed hotfix records.
+Password Security,Password Policy,INFO,Password policy information collected.

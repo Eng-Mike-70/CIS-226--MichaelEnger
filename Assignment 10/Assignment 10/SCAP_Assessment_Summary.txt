@@ -1,0 +1,48 @@
+SCAP SECURITY COMPLIANCE ASSESSMENT
+=======================================================
+Computer: MikesPc
+Operating System: Windows-11-10.0.26300-SP0
+Assessment Date: 2026-11-29 18:53:52
+
+ASSESSMENT SUMMARY
+-------------------------------------------------------
+Passed: 6
+Failed: 0
+Warnings: 0
+Errors: 0
+Compliance Score: 100.00%
+
+DETAILED RESULTS
+-------------------------------------------------------
+
+Windows Firewall
+Status: PASS
+Details: All three Windows Firewall profiles are enabled. Domain: FAIL; Private: FAIL; Public: FAIL
+
+Microsoft Defender
+Status: PASS
+Details: Antivirus and real-time protection enabled.
+
+User Account Control
+Status: PASS
+Details: User Account Control is enabled.
+
+Guest Account
+Status: PASS
+Details: Guest account is disabled.
+
+SMBv1 Configuration
+Status: PASS
+Details: SMBv1 is disabled.
+
+Secure Boot
+Status: PASS
+Details: Secure Boot is enabled.
+
+Installed Updates
+Status: INFO
+Details: Collected 7 installed hotfix records.
+
+Password Policy
+Status: INFO
+Details: Password policy information collected.
