@@ -1,0 +1,10 @@
+Control_ID,Assessment_Status,Evidence_Reference,Assessment_Date
+AC-2,Failed,HR termination record and enabled account,2026-11-10
+AC-7,Passed,Account lockout policy export,2026-11-11
+AU-2,Untested,,
+CM-6,Failed,Baseline drift report,2026-11-12
+IR-4,Passed,Tabletop exercise report,2026-11-12
+RA-5,Passed,Scanner results,2026-11-13
+SC-8,Not Applicable,Documented scope exclusion,2026-11-14
+SI-2,Failed,Patch backlog report,2026-11-15
+CP-9,Passed,Restore test report,2026-11-16
