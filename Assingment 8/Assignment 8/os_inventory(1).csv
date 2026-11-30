@@ -1,0 +1,16 @@
+﻿Host,IP_Address,OS_Name,OS_Build,Asset_Criticality,Asset_Type,Last_Seen,Owner
+WEB-01,192.168.56.101,Windows Server 2019,17763,High,Server,2026-11-06,IT-Team-1
+DB-01,192.168.56.102,Windows Server 2022,20348,High,Server,2026-11-06,IT-Team-2
+FILE-01,192.168.56.103,Windows Server 2016,14393,High,Server,2026-11-06,IT-Team-3
+DC-01,192.168.56.104,Windows Server 2022,20348,Critical,Domain Controller,2026-11-06,IT-Team-4
+WS-01,192.168.56.105,Windows 11 Enterprise,26100,Medium,Workstation,2026-11-06,IT-Team-1
+WS-02,192.168.56.106,Windows 10 Enterprise,19045,Medium,Workstation,2026-11-06,IT-Team-2
+WS-03,192.168.56.107,Windows 11 Pro,26100,Low,Workstation,2026-11-06,IT-Team-3
+WS-04,192.168.56.108,Windows 10 Pro,19045,Low,Workstation,2026-11-06,IT-Team-4
+WS-05,192.168.56.109,Windows 11 Enterprise,26100,Medium,Workstation,2026-11-06,IT-Team-1
+WS-06,192.168.56.110,Windows 11 Pro,26100,Low,Workstation,2026-11-06,IT-Team-2
+WS-07,192.168.56.111,Windows 10 Enterprise,19045,High,Workstation,2026-11-06,IT-Team-3
+WS-08,192.168.56.112,Windows 11 Enterprise,26100,Medium,Workstation,2026-11-06,IT-Team-4
+APP-01,192.168.56.113,Windows Server 2019,17763,High,Server,2026-11-06,IT-Team-1
+LEGACY-01,192.168.56.114,Windows Server 2012 R2,9600,High,Server,2026-11-06,IT-Team-2
+WS-09,192.168.56.115,Windows 11 Pro,26100,Low,Workstation,2026-11-06,IT-Team-3
