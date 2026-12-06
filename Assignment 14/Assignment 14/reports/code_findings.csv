@@ -1,0 +1,5 @@
+File,Line,Rule,Severity,Finding
+review_me.py,5,R01,High,Hardcoded secret
+review_me.py,7,R02,Medium,Weak hash algorithm
+review_me.py,9,R03,High,Shell execution enabled
+review_me.py,11,R04,High,TLS verification disabled
