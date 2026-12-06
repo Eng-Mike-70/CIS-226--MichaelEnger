@@ -1,0 +1,58 @@
+WEEK 7 CYBERSECURITY DATA VISUALIZATION — MANAGEMENT SUMMARY
+
+Dataset overview
+The dataset contains 1,040 cybersecurity event records covering
+November 01, 2026 through November 14, 2026 (UTC).
+The data is synthetic. Events are not necessarily confirmed incidents.
+
+Events by type
+Event_Type
+Failed Login        364
+Successful Login    235
+Firewall Deny       220
+Web Policy Alert    133
+Malware Alert        88
+
+The most common event type is Failed Login with 364 records
+(35.0% of all events).
+
+Severity distribution
+Severity
+Critical          44
+High             108
+Medium           352
+Low              301
+Informational    235
+
+There are 152 High or Critical events. Severity labels indicate
+priority for review; they do not by themselves confirm compromise.
+
+Daily volume
+The highest daily volume was 100 events on Nov 06, 2026 (100 events), Nov 11, 2026 (100 events).
+The daily series is shown in UTC. Peaks are leads for further investigation,
+not proof of malicious activity.
+
+Unresolved High and Critical events by asset
+Asset_Group
+Web         32
+Identity    31
+Network     29
+Endpoint    19
+
+There are 111 unresolved High or Critical events in total. Unresolved
+means Status is Open or Investigating. Web and Identity have the largest
+review queues based on this dataset.
+
+Recommended follow-up actions
+1. Triage the 111 unresolved High and Critical records, starting with
+   the Web and Identity asset groups; validate each alert against relevant
+   endpoint, identity, firewall, and application evidence.
+2. Review the two peak-volume dates and correlate event types, source IPs,
+   and asset groups with other available logs to determine whether the increase
+   reflects expected activity, a configuration issue, or a security concern.
+
+Interpretation and limitations
+Event counts show recorded alert volume, not successful attacks or confirmed
+system compromise. Alerts can be false positives, duplicated patterns, or
+benign activity. Conclusions require investigation and corroborating evidence.
+All timestamps are treated as UTC, consistent with the source notebook.
