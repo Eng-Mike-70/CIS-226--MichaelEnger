@@ -1,0 +1,23 @@
+DIGITAL FORENSICS INVESTIGATION SUMMARY
+================================================
+
+Investigation time (UTC): 2026-12-12T21:56:16.754609+00:00
+Baseline records: 100
+Recovered evidence files: 102
+
+CLASSIFICATION TOTALS
+UNCHANGED: 90
+MODIFIED: 5
+MISSING: 5
+NEW: 7
+Total classified paths: 107
+
+EVIDENCE INTEGRITY CHECK
+PASS - evidence file hashes, sizes, and modification times were unchanged during analysis.
+
+INTERPRETATION
+A SHA-256 mismatch establishes that the recovered file's content differs from the content represented by the baseline hash. It does not, by itself, establish who changed the file, when or why it was changed, or whether the change was malicious. Legitimate updates, routine editing, software activity, corruption, or an incorrect baseline may also explain a mismatch. Additional corroborating evidence is required to determine intent.
+
+INTEGRITY VERIFICATION DETAILS
+Files in before snapshot: 102
+Files in after snapshot:  102
